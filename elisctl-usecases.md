@@ -21,6 +21,8 @@ In the BASIC scenario, likely iterating a bit by trial and error before finding 
 
 In more advanced scenarios, I think it's fine to assume and enforce that each queue would have a separate schema object (that could make the interface much more straightforward to do).
 
+This includes the awesome xls-to-enum tooling.
+
 ## Implementation
 
 ### Find out object ids (e.g. for API usage)
@@ -44,3 +46,5 @@ Likely with a filter, hypothesis is that users will (almost?) always filter at l
 ### Download captured data
 
 Either for the whole queue or for a single document.
+
+This includes the CSV transformation tooling.
