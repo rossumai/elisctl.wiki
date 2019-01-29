@@ -13,7 +13,7 @@ Typical situation for initial Elis users ("BASIC" scenario): Single organization
 
 (...or many new users at once, often.)
 
-### Change user's role
+### Change user's role or queue mapping
 
 ### Modify the schema attached to their queue
 
@@ -24,6 +24,10 @@ In more advanced scenarios, I think it's fine to assume and enforce that each qu
 This includes the awesome xls-to-enum tooling.
 
 ### Find out object ids (e.g. for API usage)
+
+### Create/Rename/Delete Workspaces
+
+### Create/Rename/Delete Queues
 
 ## Integration
 
