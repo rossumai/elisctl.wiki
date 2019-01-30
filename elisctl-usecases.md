@@ -1,7 +1,7 @@
 # elisctl usecases
 
 Developers working with Elis are generally taking care of three tasks:
-- **Configuration:** Elis setup per user's requirements
+- **Configuration:** Elis setup per user's requirements (first priority)
 - **Integration:** Getting data from outside systems to Elis and from Elis to outside systems
 - **Customization:** Customizing Elis to support the specific user (business rules, interactivity, workflow)
 
