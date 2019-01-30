@@ -9,25 +9,27 @@ Typical situation for initial Elis users ("BASIC" scenario): Single organization
 
 ## Configuration
 
-### Add a new user
+### Create/List/Delete Users
 
-(...or many new users at once, often.)
+(...often add many new users at once.)
 
 ### Change user's role or queue mapping
 
-### Modify the schema attached to their queue
+### Reset user's password
+
+### Create/List/Rename/Delete Workspaces
+
+### Create/List/Rename/RenameInbox/Delete Queues
+
+List ideally with workspace-based filter being only optional.
+
+### Modify the schema attached to a queue
 
 In the BASIC scenario, likely iterating a bit by trial and error before finding the ideal schema.
 
 In more advanced scenarios, I think it's fine to assume and enforce that each queue would have a separate schema object (that could make the interface much more straightforward to do).
 
 This includes the awesome xls-to-enum tooling.
-
-### Find out object ids (e.g. for API usage)
-
-### Create/Rename/Delete Workspaces
-
-### Create/Rename/Delete Queues
 
 ## Integration
 
