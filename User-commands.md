@@ -51,3 +51,13 @@ elisctl user ID change
 * `--queue_id, -q`: queue IDs to associate the user with (multiple ids allowed). Original queues not preserved.
 * `--group, -g`: permission group (one of `admin`, `annotator`, `viewer`, multiple groups allowed). Original groups not preserved.
 * `--locale, -l`: localization of Verification interface (one of `en` (default), `cs`)
+* `--username, -u`
+* `--password, -p` (we should check if this actually works over API)
+
+### Reset password
+
+```shell
+elisctl user ID reset-password
+```
+
+It's not possible over API at the moment. Must be implemented.
