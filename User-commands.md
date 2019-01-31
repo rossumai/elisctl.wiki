@@ -1,5 +1,3 @@
-## User
-
 ### Create
 
 BASIC: Will create a user in the organization of admin.
