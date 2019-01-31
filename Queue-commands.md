@@ -3,11 +3,12 @@
 BASIC: Will create a queue in a workspace.
 ? If there is only one workspace, then workspace is optional.
 ```shell
-elisctl queue create NAME [INBOX-PREFIX]
+elisctl queue create NAME [INBOX-PREFIX] [SCHEMA-CONTENT-FILE]
 1, inbox-prefix-unique#@elis.rossum.ai
 ```
 
 Without `INBOX-PREFIX` a queue without inbox is created.
+Without `SCHEMA-CONTENT-FILE` a queue with empty/default schema is created.
 
 ADVANCED:
 * `--worksapce_id, -w`: workspace ID in which the queue should be created
@@ -54,3 +55,4 @@ ADVANCED:
 ? Can be a sentinel `all` to include all users of organization.
 * `--inbox-prefix, -i`, ? if has the same prefix as any queue of the organization,
  then instead of creating new unique inbox address the other is used.
+* `--schema-content-file, -s`
