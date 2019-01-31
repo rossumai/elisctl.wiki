@@ -2,5 +2,5 @@
 ### [CLI Structure](https://github.com/rossumai/elisctl/wiki/CLI-structure)
 * [User](https://github.com/rossumai/elisctl/wiki/User-commands)
 * [Queue](https://github.com/rossumai/elisctl/wiki/Queue-commands)
-* [Workspace](https://github.com/rossumai/elisctl/wiki/Workspace-commands)
 * [Schema](https://github.com/rossumai/elisctl/wiki/Schema-commands)
+* [Workspace](https://github.com/rossumai/elisctl/wiki/Workspace-commands)
