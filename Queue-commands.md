@@ -1,23 +1,23 @@
 ### Create
 
-BASIC: Will create a queue in a workspace.
+Will create a queue in a workspace.
 ? If there is only one workspace, then workspace is optional.
 ```shell
-elisctl queue create NAME [INBOX-PREFIX] [SCHEMA-CONTENT-FILE]
+elisctl queue create NAME [--inbox-prefix=PREFIX] [--schema-content-file=FILE]
 1, inbox-prefix-unique#@elis.rossum.ai
 ```
 
-Without `INBOX-PREFIX` a queue without inbox is created.
-Without `SCHEMA-CONTENT-FILE` a queue with empty/default schema is created.
+Without `--inbox-prefix` a queue without inbox is created.
+Without `--schema-content-file` a queue with empty/default schema is created.
 
 ADVANCED:
-* `--worksapce_id, -w`: workspace ID in which the queue should be created
-* `--user_id, -u`: user ID, which should be associated with this queue (multiple ids allowed).
-? Can be a sentinel `all` to include all users of organization.
+* `--worksapce-id, -w`: workspace ID in which the queue should be created
+* `--user-id, -u`: user ID, which should be associated with this queue (multiple ids allowed).
+* `--all-users`: include all users of organization.
 
 ### List
 
-BASIC: Shows table of queues in organization.
+Shows table of queues in organization.
 ```shell
 elisctl queue list
 
@@ -29,12 +29,11 @@ elisctl queue list
 
 ADVANCED:
 * `--group-by`: e.g. `workspace`
-* `filter`: e.g. `--workspace_id`, `--user_id`, `--inbox-prefix`
-* ...
+* `filter`: e.g. `--workspace-id`, `--user-id`, `--inbox-prefix`
 
 ### Delete
 
-BASIC: Deletes whole queue with all annotations.
+Deletes whole queue with all annotations.
 
 ```shell
 elisctl queue ID delete --yes
@@ -42,16 +41,16 @@ elisctl queue ID delete --yes
 
 ### Change
 
-Probably ADVANCED
+ADVANCED
 
 ```shell
-elisctl queue ID change
+elisctl queue change ID
 ```
 
 ADVANCED:
 * `--name, -n`
-* `--worksapce_id, -w`: move the queue to a workspace ID
-* `--user_id, -u`: user ID, which should be associated with this queue (multiple ids allowed). Original queues not preserved.
+* `--workspace-id, -w`: move the queue to a workspace ID
+* `--user-id, -u`: user ID, which should be associated with this queue (multiple ids allowed). Original queues not preserved.
 ? Can be a sentinel `all` to include all users of organization.
 * `--inbox-prefix, -i`, ? if has the same prefix as any queue of the organization,
  then instead of creating new unique inbox address the other is used.
