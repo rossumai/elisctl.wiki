@@ -4,6 +4,7 @@ Will create a new user in the organization.
 No associated queue (? might associate with the only queue in organization.)
 ```shell
 elisctl user create USERNAME PASSWORD
+123
 ```
 
 ADVANCED:
