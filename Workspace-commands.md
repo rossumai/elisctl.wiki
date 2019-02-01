@@ -1,16 +1,17 @@
 ### Create
 
-BASIC: Will create a workspace in an organization.
+Will create a workspace in an organization.
 ```shell
 elisctl workspace create NAME
+231
 ```
 
-* `--organization_id, -o`: useful only for superadmin (no need to advertise)
+* `--organization-id, -o`: useful only for superadmin (no need to advertise)
 
 
 ### List
 
-BASIC: Shows table of workspaces in organization.
+Shows table of workspaces in organization.
 ```shell
 elisctl workspace list
 
@@ -23,18 +24,18 @@ elisctl workspace list
 
 ### Delete
 
-BASIC: Deletes whole workspace with all queues and annotations.
+Deletes whole workspace with all queues and annotations.
 
 ```shell
-elisctl workspace ID delete --yes
+elisctl workspace delete ID --yes
 ```
 
 ### Change
 
-Probably ADVANCED
+ADVANCED
 
 ```shell
-elisctl workspace ID change
+elisctl workspace change ID
 ```
 
 * `--name, -n`
