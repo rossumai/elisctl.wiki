@@ -47,7 +47,6 @@ ADVANCED
 elisctl queue change ID
 ```
 
-ADVANCED:
 * `--name, -n`
 * `--workspace-id, -w`: move the queue to a workspace ID
 * `--user-id, -u`: user ID, which should be associated with this queue (multiple ids allowed). Original queues not preserved.
